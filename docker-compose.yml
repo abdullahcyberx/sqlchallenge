@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  sqli-challenge:
+    build: .
+    container_name: cir_sqli_web
+    ports:
+      - "4600:4600"
+    restart: unless-stopped

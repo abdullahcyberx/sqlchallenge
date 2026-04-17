@@ -1,0 +1,4 @@
+solve.py
+__pycache__/
+*.sqlite3
+*.db
